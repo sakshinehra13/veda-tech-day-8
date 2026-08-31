@@ -26,4 +26,5 @@ cd veda-tech-day-8
 pip install streamlit
 streamlit run todo.py
 
-
+[![Netlify Status](https://api.netlify.com/api/v1/badges/75132080-34f0-49d0-89ae-cdb32dbf2b9c/deploy-status)](https://app.netlify.com/projects/todopython/deploys)
+   
